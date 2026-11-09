@@ -274,7 +274,7 @@ Installation and Setup
 
 1. Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/ben-knee-to/formula1-analysis.git
 cd YOUR_REPOSITORY
 
 Replace the placeholders with the repository's actual GitHub URL.
