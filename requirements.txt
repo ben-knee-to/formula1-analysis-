@@ -1,0 +1,15 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+kagglehub
+jupyter
+
+
+scikit-learn
+joblib
+pathlib
+
+streamlit
+plotly
